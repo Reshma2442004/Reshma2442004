@@ -1,30 +1,108 @@
+
+<h1 align="center">👋 Hi, I'm Reshma Gade</h1>
+
+<h3 align="center">
+  Aspiring Automation Test Engineer | QA Enthusiast | Software Testing
+</h3>
+
 <p align="center">
-  <img src="https://github.com/Reshma2442004/Reshma2442004/blob/main/assets/Reshma%20Gade_page-0001.jpg" alt="Banner" width="100%" />
+  Passionate about Software Quality Assurance, Test Automation, and building reliable software applications.
 </p>
 
-<h1 align="center">Hi 👋, I'm Reshma Gade</h1>
-<h3 align="center">I am Passionate about software development ,continuous learning ,problem-solving and creating impactful projects.</h3>
+---
 
-<img src="./assets/Coding.gif" alt="Coding Animation" width="400" align="right"/>
+### 💼 Current Experience
 
-- 🔭 I’m currently working on **Web Projects**
+- 🔭 Working as a **Test Automation Engineer Intern at Capgemini India**
+- 🌱 Learning **Playwright with JavaScript, API Testing, and Automation Frameworks**
+- 🧪 Exploring Manual Testing, Functional Testing, Regression Testing, and Test Case Design
+- 💻 Practicing automation through real-world projects and hands-on assignments
+- 📚 Strengthening my knowledge of SQL, JavaScript, and Software Testing methodologies
 
-- 🌱 I’m currently learning **Frameworks, Cloud-Services and deployment techniques.**
+---
 
-- 💬 Ask me about **Ask me about my projects, research work and hackathon experience**
+### 🛠️ Technical Skills
 
-- 📫 How to reach me **reshmagade.wai@gmail.com**
+**Automation & Testing**
 
-- ⚡ Fun fact **😄Once i managed an entire event while preparing for a hackathon and loved the challenge!**
+<p>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/API%20Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Manual%20Testing-4479A1?style=for-the-badge"/>
+</p>
 
-<h3 align="left">Connect with me:</h3>
+**Programming & Database**
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
+
+**Tools & Technologies**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>
+
+---
+
+### 🚀 Projects & Practice
+
+- **Playwright Automation:** Developing automation scripts using Playwright and JavaScript.
+- **SauceDemo Automation:** Practicing Page Object Model (POM), test scenarios, and data-driven testing.
+- **API Testing:** Exploring REST API automation, HTTP methods, response validation, and assertions.
+- **Web Application Testing:** Practicing functional testing, positive and negative scenarios, and UI validation.
+
+---
+
+### 🎓 Education
+
+- 🎓 **B.E. in Information Technology** – Modern College of Engineering, Pune
+- 🎓 **Diploma in Computer Engineering** – Government Polytechnic, Karad
+
+---
+
+### 🏆 Achievements & Activities
+
+- Completed Global Insurance Certification at Capgemini.
+- Participated in technical hackathons and college-level activities.
+- Six Sigma Green Belt Certification.
+- AWS Cloud AICTE Virtual Internship.
+
+---
+
+### 🤝 Connect With Me
+
 <p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/reshma-gade-09732b242" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/reshma-gade-09732b242" height="30" width="40" /></a>
+  <a href="mailto:reshmagade.wai@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/reshma-gade-09732b242/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Reshma2442004">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=reshma2442004&show_icons=true&locale=en&layout=compact" alt="reshma2442004" /></p>
+### 📊 GitHub Statistics
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Reshma2442004&show_icons=true&theme=default" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reshma2442004&layout=compact&theme=default" height="160" />
+</p>
 
+---
+
+<p align="center">
+  ⭐ Always learning, always improving, and passionate about delivering quality software.
+</p>
